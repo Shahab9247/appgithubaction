@@ -2,7 +2,7 @@ from src.math_operations import add,sub
 
 def test_add():
     assert add(1,2) == 3
-    assert add(3,4) == 5
+    assert add(3,4) == 7
     assert add(-1,1)==0
 
 def test_sub():
